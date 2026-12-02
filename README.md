@@ -1,5 +1,7 @@
 # PowerShell operations scripts
 
+> **Maintenance status:** Historical examples. Retained for reference and no longer actively maintained.
+
 A collection of Windows PowerShell examples for monitoring NetScaler and SQL Server and testing monitoring alerts. The original files are stored without a `.ps1` extension.
 
 | Script | Purpose | Output or impact |
